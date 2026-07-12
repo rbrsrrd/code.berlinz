@@ -20,7 +20,8 @@ app.get('/style.css', (req, res) => res.sendFile(path.join(__dirname, 'style.css
 app.get('/app.js', (req, res) => res.sendFile(path.join(__dirname, 'app.js')));
 app.get('/i18n.js', (req, res) => res.sendFile(path.join(__dirname, 'i18n.js')));
 app.get('/words.js', (req, res) => res.sendFile(path.join(__dirname, 'words.js')));
-
+app.get('/sitemap.xml', (req, res) => res.sendFile(path.join(__dirname, 'sitemap.xml')));
+app.get('/googlea14e8efac2f5b931.html', (req, res) => res.sendFile(path.join(__dirname, 'googlea14e8efac2f5b931.html')));
 // تخديم الملفات العامة احتياطاً
 app.use(express.static(__dirname));
 
